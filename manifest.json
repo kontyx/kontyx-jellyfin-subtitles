@@ -1,0 +1,29 @@
+[
+  {
+    "guid": "8f3c2a91-6d4e-4b17-9a5c-2e8f1d7b4c60",
+    "name": "KONTYX Subtitles",
+    "description": "KONTYX subtitle provider with optional automatic AI translation and a shared KONTYX account.",
+    "overview": "Subtitles for movies and TV episodes in supported KONTYX languages.",
+    "owner": "KONTYX",
+    "category": "Subtitles",
+    "versions": [
+      {
+        "version": "1.1.0.0",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://subs.kontyx.gr/jellyfin/releases/KONTYX.Subtitles-1.1.0.0-jellyfin-12.zip",
+        "checksum": "ccac364684da5fcbc11e9148011dd078",
+        "timestamp": "2026-12-12T20:49:36.095147+00:00",
+        "changelog": "Initial stable release: subtitle search and optional account-controlled AI translation."
+      },
+      {
+        "version": "1.0.0.0",
+        "changelog": "Initial stable release: subtitle search and optional account-controlled AI translation.",
+        "targetAbi": "10.11.11.0",
+        "sourceUrl": "https://subs.kontyx.gr/jellyfin/releases/KONTYX.Subtitles-1.0.0.0-jellyfin-10.11.11.zip",
+        "checksum": "0008c7a54df20f3c664e88c0321b6a12",
+        "timestamp": "2026-12-12T20:07:58.261039+00:00"
+      }
+    ],
+    "imageUrl": "https://subs.kontyx.gr/jellyfin/kontyx-stremio.png"
+  }
+]
