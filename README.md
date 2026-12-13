@@ -2,6 +2,10 @@
 
 An independent third-party subtitle provider plugin for Jellyfin. Connect a KONTYX account to search and download available subtitles for movies and TV episodes. Optional AI translation uses the hosted KONTYX service and may incur charges according to the account settings. The plugin is licensed GPL-3.0-only; the hosted service is separate.
 
+## Development disclosure
+
+The plugin was primarily developed with AI-assisted coding tools. KONTYX has tested the resulting plugin; the hosted service and its implementation remain separate from this repository.
+
 ## Install
 
 1. Open Jellyfin Dashboard > Plugins > Repositories.
